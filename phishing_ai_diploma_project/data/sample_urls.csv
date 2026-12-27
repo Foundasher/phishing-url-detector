@@ -1,0 +1,17 @@
+url,label
+https://www.google.com,legitimate
+https://www.microsoft.com/en-us,legitimate
+https://github.com/login,legitimate
+https://www.wikipedia.org,legitimate
+https://www.amazon.com,legitimate
+https://www.paypal.com/signin,legitimate
+https://www.apple.com,legitimate
+https://www.linkedin.com/login,legitimate
+http://192.168.1.10/paypal/login,phishing
+http://secure-paypal-login.verify-account.com,phishing
+http://bank-update-account-security.com/login,phishing
+http://free-gift-card-winner.ru/claim,phishing
+http://login.microsoft-security-check.net,phishing
+http://account-verify-paypal.com/update,phishing
+http://bit.ly/paypal-security-alert,phishing
+http://confirm-your-bank-account.info,phishing
